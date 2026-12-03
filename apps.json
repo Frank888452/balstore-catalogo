@@ -27,6 +27,18 @@
       "apk": "https:\/\/github.com\/Frank888452\/balstore-catalogo\/releases\/download\/com.balstore.app-3\/com.balstore.app-3.apk",
       "icon": "https:\/\/raw.githubusercontent.com\/Frank888452\/balstore-catalogo\/main\/icons\/com.balstore.app.png?v=3",
       "size": 1179478
+    },
+    {
+      "id": "com.netxxus.vip",
+      "name": "Xuper Hydra",
+      "versionName": "4.99.81",
+      "versionCode": 49981,
+      "description": "XuperHydra Netxxus, sin cuenta y con vpn.",
+      "apk": "https:\/\/github.com\/Frank888452\/balstore-catalogo\/releases\/download\/com.netxxus.vip-49981\/com.netxxus.vip-49981.apk",
+      "icon": "https:\/\/raw.githubusercontent.com\/Frank888452\/balstore-catalogo\/main\/icons\/com.netxxus.vip.png?v=49981",
+      "size": 46654340,
+      "updatedAt": 1796302472253,
+      "addedAt": 1796302472253
     }
   ]
 }
