@@ -47,6 +47,16 @@
       "apk": "https:\/\/github.com\/Frank888452\/balstore-catalogo\/releases\/download\/com.netxxus.vip-49981\/com.netxxus.vip-49981.apk",
       "icon": "https:\/\/raw.githubusercontent.com\/Frank888452\/balstore-catalogo\/main\/icons\/com.netxxus.vip.png?v=49981",
       "size": 46654340
+    },
+    {
+      "id": "com.android.mgstxNF",
+      "name": "Xuper Tv NF",
+      "versionName": "4.35.1",
+      "versionCode": 43501,
+      "description": "XuperTvNF principal, sin cuenta y sin vpn.",
+      "apk": "https:\/\/github.com\/Frank888452\/balstore-catalogo\/releases\/download\/com.android.mgstxNF-43501\/com.android.mgstxNF-43501.apk",
+      "icon": "https:\/\/raw.githubusercontent.com\/Frank888452\/balstore-catalogo\/main\/icons\/com.android.mgstxNF.png?v=43501",
+      "size": 51374730
     }
   ]
 }
