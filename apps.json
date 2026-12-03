@@ -39,6 +39,18 @@
       "size": 46654340,
       "updatedAt": 1796302472253,
       "addedAt": 1796302472253
+    },
+    {
+      "id": "com.lite.fczx",
+      "name": "Xuper",
+      "versionName": "4.34.4",
+      "versionCode": 43404,
+      "description": "XuperTv focuz, sin cuenta y con vpn.",
+      "apk": "https:\/\/github.com\/Frank888452\/balstore-catalogo\/releases\/download\/com.lite.fczx-43404\/com.lite.fczx-43404.apk",
+      "icon": "https:\/\/raw.githubusercontent.com\/Frank888452\/balstore-catalogo\/main\/icons\/com.lite.fczx.png?v=43404",
+      "size": 36015078,
+      "updatedAt": 1796302537305,
+      "addedAt": 1796302537305
     }
   ]
 }
