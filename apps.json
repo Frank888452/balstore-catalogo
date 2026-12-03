@@ -11,15 +11,15 @@
       "size": 1179478
     },
     {
-      "id": "com.netxxus.vip",
+      "id": "com.netxxus.hydra",
       "name": "Xuper Hydra",
-      "versionName": "4.99.81",
-      "versionCode": 49981,
+      "versionName": "5.2.0",
+      "versionCode": 50200,
       "description": "XuperHydra Netxxus, sin cuenta y con vpn.",
-      "apk": "https:\/\/github.com\/Frank888452\/balstore-catalogo\/releases\/download\/com.netxxus.vip-49981\/com.netxxus.vip-49981.apk",
-      "icon": "https:\/\/raw.githubusercontent.com\/Frank888452\/balstore-catalogo\/main\/icons\/com.netxxus.vip.png?v=49981",
-      "size": 46654340,
-      "updatedAt": 1796302472253,
+      "apk": "https:\/\/github.com\/Frank888452\/balstore-catalogo\/releases\/download\/com.netxxus.hydra-50200\/com.netxxus.hydra-50200.apk",
+      "icon": "https:\/\/raw.githubusercontent.com\/Frank888452\/balstore-catalogo\/main\/icons\/com.netxxus.hydra.png?v=50200",
+      "size": 35934189,
+      "updatedAt": 1796320473659,
       "addedAt": 1796302472253
     },
     {
