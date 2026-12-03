@@ -14,7 +14,7 @@
       "name": "MiVPN",
       "versionName": "1.0",
       "versionCode": 1,
-      "description": "VPN Gratis (funciona con ics-openvpn)",
+      "description": "VPN Gratis (funciona con ics-openvpn).",
       "apk": "https:\/\/github.com\/Frank888452\/balstore-catalogo\/releases\/download\/com.mivpn.app-1\/com.mivpn.app-1.apk",
       "size": 130757
     },
