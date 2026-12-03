@@ -26,15 +26,6 @@
       "description": "Complemento de mivpn.",
       "apk": "https:\/\/github.com\/Frank888452\/balstore-catalogo\/releases\/download\/de.blinkt.openvpn-225\/de.blinkt.openvpn-225.apk",
       "size": 39458029
-    },
-    {
-      "id": "com.android.mgstvNF404",
-      "name": "Xuper Tv NF",
-      "versionName": "4.99.20",
-      "versionCode": 49920,
-      "description": "Respaldo. Funciona sin cuenta pero con VPN.",
-      "apk": "https:\/\/github.com\/Frank888452\/balstore-catalogo\/releases\/download\/com.android.mgstvNF404-49920\/com.android.mgstvNF404-49920.apk",
-      "size": 32527399
     }
   ]
 }
