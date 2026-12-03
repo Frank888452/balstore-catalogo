@@ -87,18 +87,6 @@
       "size": 12213247,
       "updatedAt": 1796306842428,
       "addedAt": 1796306842428
-    },
-    {
-      "id": "com.xutv.x1x",
-      "name": "Xuper",
-      "versionName": "4.99.3",
-      "versionCode": 49903,
-      "description": "XuperTvx1",
-      "apk": "https:\/\/github.com\/Frank888452\/balstore-catalogo\/releases\/download\/com.xutv.x1x-49903\/com.xutv.x1x-49903.apk",
-      "icon": "https:\/\/raw.githubusercontent.com\/Frank888452\/balstore-catalogo\/main\/icons\/com.xutv.x1x.png?v=49903",
-      "size": 38634789,
-      "updatedAt": 1796306901923,
-      "addedAt": 1796306901923
     }
   ]
 }
