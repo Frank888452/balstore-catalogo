@@ -17,16 +17,6 @@
       "description": "Complemento de mivpn.",
       "apk": "https:\/\/github.com\/Frank888452\/balstore-catalogo\/releases\/download\/de.blinkt.openvpn-225\/de.blinkt.openvpn-225.apk",
       "size": 39458029
-    },
-    {
-      "id": "com.lite.fczx",
-      "name": "Xuper",
-      "versionName": "4.34.4",
-      "versionCode": 43404,
-      "description": "XuperTv, sin cuenta y con vpn.",
-      "apk": "https:\/\/github.com\/Frank888452\/balstore-catalogo\/releases\/download\/com.lite.fczx-43404\/com.lite.fczx-43404.apk",
-      "icon": "https:\/\/raw.githubusercontent.com\/Frank888452\/balstore-catalogo\/main\/icons\/com.lite.fczx.png?v=43404",
-      "size": 36015078
     }
   ]
 }
