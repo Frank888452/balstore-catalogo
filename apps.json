@@ -3,12 +3,14 @@
     {
       "id": "com.balstore.app",
       "name": "BalStore",
-      "versionName": "0.03",
-      "versionCode": 3,
+      "versionName": "0.04",
+      "versionCode": 4,
       "description": "",
-      "apk": "https:\/\/github.com\/Frank888452\/balstore-catalogo\/releases\/download\/com.balstore.app-3\/com.balstore.app-3.apk",
-      "icon": "https:\/\/raw.githubusercontent.com\/Frank888452\/balstore-catalogo\/main\/icons\/com.balstore.app.png?v=3",
-      "size": 1179478
+      "apk": "https:\/\/github.com\/Frank888452\/balstore-catalogo\/releases\/download\/com.balstore.app-4\/com.balstore.app-4.apk",
+      "icon": "https:\/\/raw.githubusercontent.com\/Frank888452\/balstore-catalogo\/main\/icons\/com.balstore.app.png?v=4",
+      "size": 1179481,
+      "updatedAt": 1796326416304,
+      "addedAt": 0
     },
     {
       "id": "com.netxxus.hydra",
