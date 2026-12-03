@@ -10,15 +10,6 @@
       "size": 130757
     },
     {
-      "id": "de.blinkt.openvpn",
-      "name": "OpenVPN for Android",
-      "versionName": "0.7.69",
-      "versionCode": 225,
-      "description": "Complemento de mivpn.",
-      "apk": "https:\/\/github.com\/Frank888452\/balstore-catalogo\/releases\/download\/de.blinkt.openvpn-225\/de.blinkt.openvpn-225.apk",
-      "size": 39458029
-    },
-    {
       "id": "com.balstore.app",
       "name": "BalStore",
       "versionName": "0.03",
