@@ -53,7 +53,7 @@
       "name": "Xuper Tv NF",
       "versionName": "4.35.2",
       "versionCode": 43502,
-      "description": "XuperTvNF principal, sin cuenta y sin vpn.",
+      "description": "XuperTvNF principal, sin cuenta y con vpn.",
       "apk": "https:\/\/github.com\/Frank888452\/balstore-catalogo\/releases\/download\/com.android.mgstxNF-43502\/com.android.mgstxNF-43502.apk",
       "icon": "https:\/\/raw.githubusercontent.com\/Frank888452\/balstore-catalogo\/main\/icons\/com.android.mgstxNF.png?v=43502",
       "size": 54216149,
