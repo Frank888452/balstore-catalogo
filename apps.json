@@ -83,6 +83,18 @@
       "size": 30808834,
       "updatedAt": 1796318203203,
       "addedAt": 1796318203203
+    },
+    {
+      "id": "com.bixmax.x1x",
+      "name": "BixPlus",
+      "versionName": "1.48",
+      "versionCode": 20008,
+      "description": "",
+      "apk": "https:\/\/github.com\/Frank888452\/balstore-catalogo\/releases\/download\/com.bixmax.x1x-20008\/com.bixmax.x1x-20008.apk",
+      "icon": "https:\/\/raw.githubusercontent.com\/Frank888452\/balstore-catalogo\/main\/icons\/com.bixmax.x1x.png?v=20008",
+      "size": 30296295,
+      "updatedAt": 1796426475096,
+      "addedAt": 1796426475096
     }
   ]
 }
