@@ -61,15 +61,15 @@
       "addedAt": 1796302759737
     },
     {
-      "id": "com.playtv.premium",
+      "id": "com.streamapp.mirror",
       "name": "PlayTV Premium",
-      "versionName": "20.1",
-      "versionCode": 201,
+      "versionName": "7.35",
+      "versionCode": 187,
       "description": "Películas y canales gratis, sin cuenta y sin vpn.",
-      "apk": "https:\/\/github.com\/Frank888452\/balstore-catalogo\/releases\/download\/com.playtv.premium-201\/com.playtv.premium-201.apk",
-      "icon": "https:\/\/raw.githubusercontent.com\/Frank888452\/balstore-catalogo\/main\/icons\/com.playtv.premium.png?v=201",
-      "size": 12213247,
-      "updatedAt": 1796497844933,
+      "apk": "https:\/\/github.com\/Frank888452\/balstore-catalogo\/releases\/download\/com.streamapp.mirror-187\/com.streamapp.mirror-187.apk",
+      "icon": "https:\/\/raw.githubusercontent.com\/Frank888452\/balstore-catalogo\/main\/icons\/com.streamapp.mirror.png?v=187",
+      "size": 9987212,
+      "updatedAt": 1796498160977,
       "addedAt": 1796306842428
     },
     {
