@@ -61,15 +61,15 @@
       "addedAt": 1796302759737
     },
     {
-      "id": "com.streamapp.mirror",
+      "id": "com.streamapp.mirror.tele",
       "name": "PlayTV Premium",
-      "versionName": "7.35",
+      "versionName": "7.35 tele",
       "versionCode": 187,
       "description": "Películas y canales gratis, sin cuenta y sin vpn.",
-      "apk": "https:\/\/github.com\/Frank888452\/balstore-catalogo\/releases\/download\/com.streamapp.mirror-187\/com.streamapp.mirror-187.apk",
-      "icon": "https:\/\/raw.githubusercontent.com\/Frank888452\/balstore-catalogo\/main\/icons\/com.streamapp.mirror.png?v=187",
-      "size": 9987212,
-      "updatedAt": 1796498160977,
+      "apk": "https:\/\/github.com\/Frank888452\/balstore-catalogo\/releases\/download\/com.streamapp.mirror.tele-187\/com.streamapp.mirror.tele-187.apk",
+      "icon": "https:\/\/raw.githubusercontent.com\/Frank888452\/balstore-catalogo\/main\/icons\/com.streamapp.mirror.tele.png?v=187",
+      "size": 17519154,
+      "updatedAt": 1796498912744,
       "addedAt": 1796306842428
     },
     {
