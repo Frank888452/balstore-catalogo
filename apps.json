@@ -65,11 +65,11 @@
       "name": "PlayTV Premium",
       "versionName": "20.1",
       "versionCode": 201,
-      "description": "Canales de TV gratis.",
+      "description": "Películas y canales gratis, sin cuenta y sin vpn.",
       "apk": "https:\/\/github.com\/Frank888452\/balstore-catalogo\/releases\/download\/com.playtv.premium-201\/com.playtv.premium-201.apk",
       "icon": "https:\/\/raw.githubusercontent.com\/Frank888452\/balstore-catalogo\/main\/icons\/com.playtv.premium.png?v=201",
       "size": 12213247,
-      "updatedAt": 1796306842428,
+      "updatedAt": 1796497844933,
       "addedAt": 1796306842428
     },
     {
