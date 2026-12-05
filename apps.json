@@ -3,13 +3,13 @@
     {
       "id": "com.balstore.app",
       "name": "BalStore",
-      "versionName": "0.09",
-      "versionCode": 9,
+      "versionName": "0.10",
+      "versionCode": 10,
       "description": "",
-      "apk": "https:\/\/github.com\/Frank888452\/balstore-catalogo\/releases\/download\/com.balstore.app-9\/com.balstore.app-9.apk",
-      "icon": "https:\/\/raw.githubusercontent.com\/Frank888452\/balstore-catalogo\/main\/icons\/com.balstore.app.png?v=9",
-      "size": 1188854,
-      "updatedAt": 1796424840922,
+      "apk": "https:\/\/github.com\/Frank888452\/balstore-catalogo\/releases\/download\/com.balstore.app-10\/com.balstore.app-10.apk",
+      "icon": "https:\/\/raw.githubusercontent.com\/Frank888452\/balstore-catalogo\/main\/icons\/com.balstore.app.png?v=10",
+      "size": 1190706,
+      "updatedAt": 1796475580039,
       "addedAt": 0
     },
     {
