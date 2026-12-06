@@ -178,6 +178,23 @@
       "vpn": 1,
       "device": 3,
       "rating": 7
+    },
+    {
+      "id": "com.msandroid.mobile",
+      "name": "Xuper",
+      "versionName": "6.8.1",
+      "versionCode": 60801,
+      "description": "Xuper focuz, sin vpn y sin cuenta para celular.",
+      "apk": "https:\/\/github.com\/Frank888452\/balstore-catalogo\/releases\/download\/com.msandroid.mobile-60801\/com.msandroid.mobile-60801.apk",
+      "icon": "https:\/\/raw.githubusercontent.com\/Frank888452\/balstore-catalogo\/main\/icons\/com.msandroid.mobile.png?v=60801",
+      "size": 42193079,
+      "updatedAt": 1796576190662,
+      "addedAt": 1796576190662,
+      "account": 1,
+      "vpn": 1,
+      "device": 1,
+      "rating": 9,
+      "badge": 1
     }
   ]
 }
