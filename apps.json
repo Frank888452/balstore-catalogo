@@ -103,7 +103,11 @@
       "icon": "https:\/\/raw.githubusercontent.com\/Frank888452\/balstore-catalogo\/main\/icons\/com.bixmax.x1x.png?v=20008",
       "size": 30296295,
       "updatedAt": 1796426475096,
-      "addedAt": 1796426475096
+      "addedAt": 1796426475096,
+      "account": 1,
+      "vpn": 1,
+      "device": 2,
+      "rating": 7
     },
     {
       "id": "rapid.player.astra",
