@@ -25,13 +25,14 @@
       "description": "XuperHydra Netxxus, sin cuenta y con vpn.",
       "apk": "https:\/\/github.com\/Frank888452\/balstore-catalogo\/releases\/download\/com.netxxus.hydra-50200\/com.netxxus.hydra-50200.apk",
       "icon": "https:\/\/raw.githubusercontent.com\/Frank888452\/balstore-catalogo\/main\/icons\/com.netxxus.hydra.png?v=50200",
-      "size": 35934189,
-      "updatedAt": 1796320473659,
+      "size": 35930093,
+      "updatedAt": 1796575862474,
       "addedAt": 1796302472253,
       "account": 1,
       "vpn": 2,
       "device": 3,
-      "rating": 8
+      "rating": 8,
+      "badge": 2
     },
     {
       "id": "com.fczx.xuper",
