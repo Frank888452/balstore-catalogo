@@ -99,7 +99,11 @@
       "icon": "https:\/\/raw.githubusercontent.com\/Frank888452\/balstore-catalogo\/main\/icons\/com.gm.xupertv.png?v=50200",
       "size": 30808834,
       "updatedAt": 1796318203203,
-      "addedAt": 1796318203203
+      "addedAt": 1796318203203,
+      "account": 1,
+      "vpn": 1,
+      "device": 3,
+      "rating": 9
     },
     {
       "id": "com.bixmax.x1x",
