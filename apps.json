@@ -115,7 +115,11 @@
       "icon": "https:\/\/raw.githubusercontent.com\/Frank888452\/balstore-catalogo\/main\/icons\/rapid.player.astra.png?v=35",
       "size": 9175020,
       "updatedAt": 1796482600450,
-      "addedAt": 1796482600450
+      "addedAt": 1796482600450,
+      "account": 1,
+      "vpn": 1,
+      "device": 1,
+      "rating": 7
     },
     {
       "id": "com.playtv.premium",
