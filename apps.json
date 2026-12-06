@@ -63,7 +63,11 @@
       "icon": "https:\/\/raw.githubusercontent.com\/Frank888452\/balstore-catalogo\/main\/icons\/com.android.mgstxNF.png?v=43501",
       "size": 51374730,
       "updatedAt": 1796403241126,
-      "addedAt": 1796302759737
+      "addedAt": 1796302759737,
+      "account": 1,
+      "vpn": 2,
+      "device": 3,
+      "rating": 9
     },
     {
       "id": "com.streamapp.mirror.tele",
