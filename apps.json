@@ -3,14 +3,19 @@
     {
       "id": "com.balstore.app",
       "name": "BalStore",
-      "versionName": "0.11",
-      "versionCode": 11,
+      "versionName": "0.12",
+      "versionCode": 12,
       "description": "",
-      "apk": "https:\/\/github.com\/Frank888452\/balstore-catalogo\/releases\/download\/com.balstore.app-11\/com.balstore.app-11.apk",
-      "icon": "https:\/\/raw.githubusercontent.com\/Frank888452\/balstore-catalogo\/main\/icons\/com.balstore.app.png?v=11",
-      "size": 1190722,
-      "updatedAt": 1796477076623,
-      "addedAt": 0
+      "apk": "https:\/\/github.com\/Frank888452\/balstore-catalogo\/releases\/download\/com.balstore.app-12\/com.balstore.app-12.apk",
+      "icon": "https:\/\/raw.githubusercontent.com\/Frank888452\/balstore-catalogo\/main\/icons\/com.balstore.app.png?v=12",
+      "size": 1195957,
+      "updatedAt": 1796569956212,
+      "addedAt": 0,
+      "account": 1,
+      "vpn": 1,
+      "device": 3,
+      "rating": 10,
+      "badge": 2
     },
     {
       "id": "com.netxxus.hydra",
