@@ -75,7 +75,11 @@
       "icon": "https:\/\/raw.githubusercontent.com\/Frank888452\/balstore-catalogo\/main\/icons\/com.streamapp.mirror.tele.png?v=187",
       "size": 17519154,
       "updatedAt": 1796498912744,
-      "addedAt": 1796306842428
+      "addedAt": 1796306842428,
+      "account": 1,
+      "vpn": 1,
+      "device": 3,
+      "rating": 9
     },
     {
       "id": "com.gm.xupertv",
