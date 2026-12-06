@@ -119,6 +119,18 @@
       "size": 12213247,
       "updatedAt": 1796498195423,
       "addedAt": 1796498195423
+    },
+    {
+      "id": "com.modocine",
+      "name": "ModoCine",
+      "versionName": "18.8",
+      "versionCode": 1,
+      "description": "Peliculas gratis, sin cuenta y sin vpn.",
+      "apk": "https:\/\/github.com\/Frank888452\/balstore-catalogo\/releases\/download\/com.modocine-1\/com.modocine-1.apk",
+      "icon": "https:\/\/raw.githubusercontent.com\/Frank888452\/balstore-catalogo\/main\/icons\/com.modocine.png?v=1",
+      "size": 61523621,
+      "updatedAt": 1796519925676,
+      "addedAt": 1796519925676
     }
   ]
 }
