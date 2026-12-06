@@ -135,7 +135,11 @@
       "icon": "https:\/\/raw.githubusercontent.com\/Frank888452\/balstore-catalogo\/main\/icons\/com.modocine.png?v=1",
       "size": 61523621,
       "updatedAt": 1796519925676,
-      "addedAt": 1796519925676
+      "addedAt": 1796519925676,
+      "account": 1,
+      "vpn": 1,
+      "device": 3,
+      "rating": 8
     }
   ]
 }
