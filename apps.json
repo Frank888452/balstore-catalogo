@@ -27,7 +27,11 @@
       "icon": "https:\/\/raw.githubusercontent.com\/Frank888452\/balstore-catalogo\/main\/icons\/com.netxxus.hydra.png?v=50200",
       "size": 35934189,
       "updatedAt": 1796320473659,
-      "addedAt": 1796302472253
+      "addedAt": 1796302472253,
+      "account": 1,
+      "vpn": 2,
+      "device": 3,
+      "rating": 8
     },
     {
       "id": "com.fczx.xuper",
