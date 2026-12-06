@@ -106,13 +106,14 @@
       "description": "XuperGM, sin cuenta y sin vpn.",
       "apk": "https:\/\/github.com\/Frank888452\/balstore-catalogo\/releases\/download\/com.gm.xupertv-50200\/com.gm.xupertv-50200.apk",
       "icon": "https:\/\/raw.githubusercontent.com\/Frank888452\/balstore-catalogo\/main\/icons\/com.gm.xupertv.png?v=50200",
-      "size": 30808834,
-      "updatedAt": 1796318203203,
+      "size": 30600599,
+      "updatedAt": 1796575897278,
       "addedAt": 1796318203203,
       "account": 1,
       "vpn": 1,
       "device": 3,
-      "rating": 9
+      "rating": 9,
+      "badge": 2
     },
     {
       "id": "com.bixmax.x1x",
