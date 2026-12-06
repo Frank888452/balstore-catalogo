@@ -127,7 +127,11 @@
       "icon": "https:\/\/raw.githubusercontent.com\/Frank888452\/balstore-catalogo\/main\/icons\/com.playtv.premium.png?v=201",
       "size": 12213247,
       "updatedAt": 1796498195423,
-      "addedAt": 1796498195423
+      "addedAt": 1796498195423,
+      "account": 1,
+      "vpn": 1,
+      "device": 3,
+      "rating": 6
     },
     {
       "id": "com.modocine",
