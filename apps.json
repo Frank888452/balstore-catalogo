@@ -195,6 +195,24 @@
       "device": 1,
       "rating": 9,
       "badge": 1
+    },
+    {
+      "id": "com.gm.xupermobile",
+      "name": "Xuper Mobile",
+      "versionName": "6.8.1",
+      "versionCode": 60801,
+      "description": "Xuper GM para celular, sin vpn y sin cuenta.",
+      "apk": "https:\/\/github.com\/Frank888452\/balstore-catalogo\/releases\/download\/com.gm.xupermobile-60801\/com.gm.xupermobile-60801.apk",
+      "icon": "https:\/\/raw.githubusercontent.com\/Frank888452\/balstore-catalogo\/main\/icons\/com.gm.xupermobile.png?v=60801",
+      "size": 23801390,
+      "updatedAt": 1796765960913,
+      "addedAt": 1796765960913,
+      "account": 1,
+      "vpn": 1,
+      "device": 1,
+      "rating": 9,
+      "badge": 1,
+      "sig": "9b5558071b67d1e835e3c6d52ec00f30b53dabc5491b391724bba92a594a2a02"
     }
   ]
 }
