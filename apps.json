@@ -45,13 +45,17 @@
       "description": "XuperTv focuz, sin cuenta y sin vpn.",
       "apk": "https:\/\/github.com\/Frank888452\/balstore-catalogo\/releases\/download\/com.fczx.xuper-50200\/com.fczx.xuper-50200.apk",
       "icon": "https:\/\/raw.githubusercontent.com\/Frank888452\/balstore-catalogo\/main\/icons\/com.fczx.xuper.png?v=50200",
-      "size": 33418695,
-      "updatedAt": 1796318029844,
+      "size": 34790855,
+      "updatedAt": 1796837374937,
       "addedAt": 1796302537305,
       "account": 1,
       "vpn": 1,
       "device": 3,
-      "rating": 9
+      "rating": 9,
+      "badge": 2,
+      "sig": "391874c150af6d93d6c3750e05bfaf5c0d3b242c2dc3d8c2486bb7d089bd775f",
+      "kind": 0,
+      "quiet": 0
     },
     {
       "id": "com.android.mgstvNF404",
