@@ -107,14 +107,16 @@
       "apk": "https:\/\/github.com\/Frank888452\/balstore-catalogo\/releases\/download\/com.gm.xupertv-50200\/com.gm.xupertv-50200.apk",
       "icon": "https:\/\/raw.githubusercontent.com\/Frank888452\/balstore-catalogo\/main\/icons\/com.gm.xupertv.png?v=50200",
       "size": 29617622,
-      "updatedAt": 1796771088083,
+      "updatedAt": 1796821145329,
       "addedAt": 1796318203203,
       "account": 1,
       "vpn": 1,
       "device": 3,
       "rating": 9,
       "badge": 2,
-      "sig": "ac48c28f2b40afcde229ef341392903387e1b4f82c2979b7744a03db2a7d50c4"
+      "sig": "ac48c28f2b40afcde229ef341392903387e1b4f82c2979b7744a03db2a7d50c4",
+      "kind": 1,
+      "quiet": 0
     },
     {
       "id": "com.bixmax.x1x",
