@@ -214,15 +214,17 @@
       "description": "Xuper GM para celular, sin vpn y sin cuenta.",
       "apk": "https:\/\/github.com\/Frank888452\/balstore-catalogo\/releases\/download\/com.gm.xupermobile-60801\/com.gm.xupermobile-60801.apk",
       "icon": "https:\/\/raw.githubusercontent.com\/Frank888452\/balstore-catalogo\/main\/icons\/com.gm.xupermobile.png?v=60801",
-      "size": 23801390,
-      "updatedAt": 1796765960913,
+      "size": 25841440,
+      "updatedAt": 1797169698186,
       "addedAt": 1796765960913,
       "account": 1,
       "vpn": 1,
       "device": 1,
       "rating": 9,
-      "badge": 1,
-      "sig": "9b5558071b67d1e835e3c6d52ec00f30b53dabc5491b391724bba92a594a2a02"
+      "badge": 2,
+      "sig": "ac48c28f2b40afcde229ef341392903387e1b4f82c2979b7744a03db2a7d50c4",
+      "kind": 1,
+      "quiet": 0
     }
   ]
 }
