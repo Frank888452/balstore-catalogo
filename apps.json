@@ -225,6 +225,37 @@
       "sig": "ac48c28f2b40afcde229ef341392903387e1b4f82c2979b7744a03db2a7d50c4",
       "kind": 1,
       "quiet": 0
+    },
+    {
+      "id": "com.mivpn.app",
+      "name": "MiVPN",
+      "versionName": "1.0",
+      "versionCode": 1,
+      "description": "MiVPN gratis, funciona solo con 2 aplicaciones.",
+      "apk": "https:\/\/github.com\/Frank888452\/balstore-catalogo\/releases\/download\/com.mivpn.app-1\/com.mivpn.app-1.apk",
+      "icon": "https:\/\/raw.githubusercontent.com\/Frank888452\/balstore-catalogo\/main\/icons\/com.mivpn.app.png?v=1",
+      "size": 130757,
+      "updatedAt": 1797291620571,
+      "addedAt": 1797291620571,
+      "account": 1,
+      "vpn": 0,
+      "device": 3,
+      "rating": 10,
+      "badge": 0,
+      "sig": "2fa30829ec75742728ac2c035c25cb21a018e920f104c91c3394572c561ff869",
+      "kind": 2,
+      "quiet": 1,
+      "parts": [
+        {
+          "id": "de.blinkt.openvpn",
+          "name": "OpenVPN for Android",
+          "versionName": "0.7.69",
+          "versionCode": 225,
+          "apk": "https:\/\/github.com\/Frank888452\/balstore-catalogo\/releases\/download\/com.mivpn.app-1\/de.blinkt.openvpn-225.apk",
+          "size": 39458029,
+          "sig": "b26483ea68fb0ab6cd51420c7e5e84bb28b980d87036222f6927b361c7cba902"
+        }
+      ]
     }
   ]
 }
