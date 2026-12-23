@@ -259,6 +259,26 @@
           "sig": "b26483ea68fb0ab6cd51420c7e5e84bb28b980d87036222f6927b361c7cba902"
         }
       ]
+    },
+    {
+      "id": "com.android.mgstvN0F4C3",
+      "name": "Xuper Tv NF",
+      "versionName": "4.35.2",
+      "versionCode": 51700,
+      "description": "XuperTv NF principal, sin cuenta y sin vpn.",
+      "apk": "https:\/\/github.com\/Frank888452\/balstore-catalogo\/releases\/download\/com.android.mgstvN0F4C3-51700\/com.android.mgstvN0F4C3-51700.apk",
+      "icon": "https:\/\/raw.githubusercontent.com\/Frank888452\/balstore-catalogo\/main\/icons\/com.android.mgstvN0F4C3.png?v=51700",
+      "size": 40685184,
+      "updatedAt": 1798039825534,
+      "addedAt": 1798039825534,
+      "account": 1,
+      "vpn": 1,
+      "device": 3,
+      "rating": 10,
+      "badge": 1,
+      "sig": "366fa8f1a4e4e9037bbda4b21b3bec9b6112eff96bfdc53dc4b49207f3f2cbac",
+      "kind": 1,
+      "quiet": 0
     }
   ]
 }
