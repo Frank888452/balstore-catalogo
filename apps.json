@@ -176,18 +176,22 @@
     {
       "id": "com.modocine",
       "name": "ModoCine",
-      "versionName": "18.8",
+      "versionName": "19.1",
       "versionCode": 1,
       "description": "Peliculas gratis, sin cuenta y sin vpn.",
       "apk": "https:\/\/github.com\/Frank888452\/balstore-catalogo\/releases\/download\/com.modocine-1\/com.modocine-1.apk",
       "icon": "https:\/\/raw.githubusercontent.com\/Frank888452\/balstore-catalogo\/main\/icons\/com.modocine.png?v=1",
-      "size": 61523621,
-      "updatedAt": 1796519925676,
+      "size": 67770320,
+      "updatedAt": 1798049534000,
       "addedAt": 1796519925676,
       "account": 1,
       "vpn": 1,
       "device": 3,
-      "rating": 7
+      "rating": 7,
+      "badge": 2,
+      "sig": "c081890cf2a1adf13e56d7b50a4f3d8edb35b7c46d6ccc732dd997b7e433be1d",
+      "kind": 1,
+      "quiet": 0
     },
     {
       "id": "com.msandroid.mobile",
